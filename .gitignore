@@ -1,0 +1,34 @@
+# --- Large binary artifacts (regenerate/download locally, do not commit) ---
+
+# PCA basis produced by train_pca.py / notebooks/pca.ipynb
+weights/
+*.npy
+
+# Face-detector weights
+models/
+*.pt
+
+# Training / test image datasets
+data/
+*.zip
+
+# Demo screen recordings
+docs/videos/
+*.mp4
+*.avi
+*.mov
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
